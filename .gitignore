@@ -1,0 +1,16 @@
+config.json
+.env
+.env.*
+logs/
+output/
+fonts/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
