@@ -1,3 +1,5 @@
+
+
 # wechat-comic-factory
 
 `wechat-comic-factory` 是一个面向微信公众号内容生产的 AI 漫画流水线项目。
@@ -49,7 +51,7 @@ wechat-comic-factory/
 
 ## 快速开始
 
-1. 参考 [config.example.json](./config.example.json) 准备配置
+1. 复制 [config.example.json](./config.example.json) 为 `config.json` 并填入真实凭据
 2. 安装依赖：`pip install -r requirements.txt`
 3. 阅读 [docs/使用手册.md](./docs/使用手册.md)
 4. 从 [scripts/run_pipeline.py](./scripts/run_pipeline.py) 了解主流程入口
